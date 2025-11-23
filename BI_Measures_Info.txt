@@ -1,0 +1,70 @@
+Meaure 1 : Total Cost
+What it shows:
+How much money the company is spending on:
+
+Wages
+Materials
+Fuel
+
+Why it matters:
+This helps management see where money is going and control unnecessary spending.
+
+
+Meaure 2 : Total Production
+What it shows:
+Total number of concrete units produced across projects.
+
+Why it matters:
+This tells us how productive the operations are and how much work is actually being completed.
+
+
+Meaure 3 : Total Rejected
+What it shows:
+How many units were damaged, failed quality check, or wasted.
+
+Why it matters:
+This highlights quality issues and wasted effort, which directly affects profit.
+
+
+
+Meaure 4 : Reject Rate
+What it shows:
+Percentage of wasted units compared to total production.
+
+Why it matters:
+A high rejection rate means money is being lost through poor quality or process issues.
+
+
+Meaure 5: Cost Per Unit
+What it shows:
+How much it costs the company to produce one unit.
+
+Why it matters:
+This helps management understand profitability and where efficiency can be improved.
+
+
+These measures help us understand three things clearly : -
+how much we spend, 
+how much we produce,
+& how efficiently the team works. 
+This allows management to quickly spot problems and take action.
+
+these awarness and visuals can help us
+reduce waste, 
+control operational costs, 
+improve team performance, 
+and increase overall profitability.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
